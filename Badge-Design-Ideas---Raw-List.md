@@ -10,3 +10,4 @@ These are in no particular order
 * Infinity gauntlet - theme tie-in centered on “the sunniest timeline”, like the Thanos snap setting things “just as they should be”.  Glove itself would have _n_ LEDs on the knuckles to represent the infinity stones. - sysaaron
 * Tron Graph - fg
 * Skynet - FG
+*  pieces to a game board, or puzzle theme, collect them all kind of theme. @Paul Taylor
