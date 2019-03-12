@@ -12,3 +12,4 @@ These are in no particular order
 * Skynet - FG
 * pieces to a game board, or puzzle theme, collect them all kind of theme. @Paul Taylor
 * Max Headroom theme @shogoc
+* Mtv theme, have even an Mtv type logo, shape.. but go with S(ec)tv, have a color screen and play videos @fg
